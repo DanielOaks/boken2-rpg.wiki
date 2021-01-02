@@ -4,7 +4,7 @@ Scripting is done in Lua, provided by [Fengari](https://fengari.io). We use Lua 
 
 For AI dialogue, we aim to use some techniques from [this talk at GDC](https://youtu.be/tAbBID3N64A). With these sort of games it's pretty common to mindlessly, quickly skip and rush through areas, and having a system like this in place might help make taking your time in those spaces feel more rewarding.
 
-But for our dialogue sequences, we'll likely use 'pages' of dialogue with tags that allow printing, conditionals, and etc similar to how Liquid templating feels, because I like Liquid a bunch.
+But for our dialogue sequences, we'll likely use branching 'pages' of dialogue with tags that allow printing, conditionals, and etc similar to how Liquid templating feels, because I like Liquid a bunch.
 
 # Scripts
 
