@@ -20,6 +20,6 @@ Each quest will need:
 # Characters
 
 - Name.
-- Schedule: Standard schedule, where they'll be at what time. Can add more specific schedules with sets of preconditions, e.g. `'season is summer' -> spend s'more time out in the flower fields.
+- Schedule: Standard schedule, where they'll be at what time. Can add more specific schedules with sets of preconditions, e.g. `'season is summer' -> spend s'more time out in the flower fields`.
 - Goals? idk lol, think about that oblivion talk where each character had goals to fulfill, maybe eat if hungry, etc etc, and try to automagically fulfill those goals. idk lol. probably too much work for not enough gain.
 - Can probably view all AI dialogue that affects this character from here?? idk
