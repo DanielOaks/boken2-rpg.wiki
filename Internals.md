@@ -16,10 +16,11 @@ Each quest will need:
 
 - Preconditions for the quest being active (think the dialogue system/talk linked above).
 - Set of standard data members (with defaults/etc), think the state of that particular quest, etc etc.
+- Can view all the 'probably related scripting' e.g. all the AI dialogue/schedule/etc triggers that contain the name of this quest, from here.
 
 # Characters
 
 - Name.
 - Schedule: Standard schedule, where they'll be at what time. Can add more specific schedules with sets of preconditions, e.g. `'season is summer' -> spend s'more time out in the flower fields`.
 - Goals? idk lol, think about that oblivion talk where each character had goals to fulfill, maybe eat if hungry, etc etc, and try to automagically fulfill those goals. idk lol. probably too much work for not enough gain.
-- Can probably view all AI dialogue that affects this character from here?? idk
+- Can view all 'probably related scripting', e.g. all the AI dialogue triggers that involve this character, from here?
