@@ -8,7 +8,14 @@ But for our dialogue sequences, we'll likely use branching 'pages' of dialogue w
 
 # Scripts
 
-Scripts that run on certain conditions. Likely when specific events are called (e.g. `'creatureKilled and creature is dragon' -> *do something*`).
+Scripts are Lua scripts that run on certain conditions.
+
+These can be:
+
+- On specific events (e.g. `'creatureKilled and creature is dragon' -> one more tally added to the 'kill dragons' quest`).
+- When certain conditions are true (e.g. `'angelaInSight and playerWearing.coolHat' -> angelaSeenCoolHat = true; angelaSays"HeyCoolHat"`).
+
+The 'dialogue' will likely be shorthanded, so that each 'trigger' can set off either a Lua script or just a piece of dialogue and some state change that gets assigned - see the above gdc talk for reference.
 
 # Quests
 
@@ -23,4 +30,4 @@ Each quest will need:
 - Name.
 - Schedule: Standard schedule, where they'll be at what time. Can add more specific schedules with sets of preconditions, e.g. `'season is summer' -> spend s'more time out in the flower fields`.
 - Goals? idk lol, think about that oblivion talk where each character had goals to fulfill, maybe eat if hungry, etc etc, and try to automagically fulfill those goals. idk lol. probably too much work for not enough gain.
-- Can view all 'probably related scripting', e.g. all the AI dialogue triggers that involve this character, from here?
+- Can view all 'probably related scripting', e.g. all the AI dialogue triggers that involve this character, from here.
